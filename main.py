@@ -40,7 +40,8 @@ CHECKLIST = [
 
 
 def main() -> None:
-    assert 1 <= len(LINE) <= 200, len(LINE)
+    MAX_CHARS = 200
+    assert 1 <= len(LINE) <= MAX_CHARS, len(LINE)
     assert "\n" not in LINE, "entry must be one line"
     assert LINE.count(".") == 1 and LINE.endswith("."), "one sentence"
     for keyword in CHECKLIST:
